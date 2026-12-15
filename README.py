@@ -8,7 +8,7 @@ Section: B
 
 ## Programs
 1. calculator.py
-2. patterns.py
+2. multiplication.py
 3. mymath.py
 4. main.py
 
